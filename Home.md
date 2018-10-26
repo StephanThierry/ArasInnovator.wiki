@@ -1,4 +1,4 @@
-(SAP Integration)[SAP_Integration]
+[SAP_Integration](SAP Integration)
 
 Welcome to the ArasTasks wiki!
 Method name: `MIN_SAP_StockReader`  
