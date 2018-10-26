@@ -1,5 +1,5 @@
 ### SAP Integration method
-How to integrate an SAP Stock lookup into your Aras Part   
+How to integrate an SAP Stock lookup into the "Part"-ItemType of Aras 
 [SAP Integration](SAP_Integration)
 
 ### Tasks
