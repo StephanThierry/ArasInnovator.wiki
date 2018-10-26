@@ -1,0 +1,48 @@
+NB! Pagenumbers are for "_Aras_Innovator11_ConfiguringSolutions_StudentGuide_June2018.pdf"
+
+
+**Task A**  
+Parts:  
+1. Search for all parts that start with "a" (p. 41)  
+2. Search for all parts that start with "a" OR "b" (p. 42)  
+3. Search for all parts that are NOT a "Component" (p. 46)  
+4. Save your search (p. 48)  
+
+If there are no parts in the database - use ItemType to run the searches:
+
+ItemTypes:    
+1. Search for all ItemTypes that start with "a" (name) (p. 41)  
+2. Search for all ItemTypes that start with "a" OR "b" (p. 42)  
+3. How many ItemTypes do NOT start with "cmf_" (p. 46)  
+4. Create a search and save it (p. 48)  
+
+
+**Task B**
+1. We need a template for storing "TestResult" (p. 68 + 80-82)  
+2. The datamodel must include the following:
+    * Description (p. 101 + p. 96) 
+    * Temperature (p. 101 + p. 96)  
+    * Unit - Ensure the user can only pick "C", "K" or "F". (p. 97 + p. 155)
+    * A Reference to a Part (only one part) (p. 98 + p. 103)
+3. We must be able to add references to a number of documents (p. 213-222)
+4. We must be able to add any number of comments (p. 223)
+5. We must allow everyone to see the data but only 
+   allow "Engineering" to add new items (p. 81 + p. 179)
+
+
+
+1. Create a user, add him to Engineering. Can you login as the user and make a new item? (p. 173)
+Log back in as admin / or give your user access
+2. If you have not already done so - implement the datamodel with all the requirements discussed in Task B
+3. Create a simple form to view the data (p. 125-129)
+4. Create lifecycle map Draft->Active->Closed
+5. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
+6. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
+```mermaid
+graph TD;
+    Mechanical-->Max_pressure;
+    Mechanical-->Material;
+    Electric-->Max_pressure;
+    Electric-->Voltage;
+    Electric-->Power_supply_AC_or_DC;
+```
