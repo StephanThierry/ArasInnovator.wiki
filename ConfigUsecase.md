@@ -38,11 +38,5 @@ Log back in as admin / or give your user access
 4. Create lifecycle map Draft->Active->Closed
 5. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
 6. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
-```mermaid
-graph TD;
-    Mechanical-->Max_pressure;
-    Mechanical-->Material;
-    Electric-->Max_pressure;
-    Electric-->Voltage;
-    Electric-->Power_supply_AC_or_DC;
-```
+
+![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
