@@ -4,7 +4,7 @@ How to integrate an SAP Stock lookup into the "Part"-ItemType of Aras
 
 ### Tasks
 Tasks for Innovator configuring Solutions  
-[SAP Integration](SAP_Integration)
+[Usecase](ConfigUsecase)
 
 ### Development help  
 
