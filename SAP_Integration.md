@@ -1,3 +1,5 @@
+SAP API Documentation: https://api.sap.com/api/API_MATERIAL_STOCK_SRV/resource  
+
 Method name: `MIN_SAP_StockReader`  
 Type: `C#`  
 ItemType: `Part`  
