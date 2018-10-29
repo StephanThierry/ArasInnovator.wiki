@@ -3,7 +3,7 @@ https://api.sap.com/api/API_MATERIAL_STOCK_SRV/resource
 
 Method name: `SAP_StockReader`  
 Type: `C#`  
-ItemType: `Part`  
+ItemType: `Part` (or any you'd like)    
 Event: `OnAfterGet`  
 Package:  `com.aras.innovator.solution.PLM`  
 
