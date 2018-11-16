@@ -15,11 +15,13 @@ In `<ReferencedAssemblies>` add: `<name>$(binpath)/Newtonsoft.Json.dll</name>`
 
 Part Properties:  
 **sap_material** - String  
-**sap_materialbaseunit** - Federated  ( * )  
-**sap_matlwrhsstkqtyinmatlbaseunit** - Federated  ( * )  
-**sap_materialfound** - Federated  ( * )  
+**sap_materialbaseunit** - SAP Unit - Federated  ( * )  
+**sap_matlwrhsstkqtyinmatlbaseunit** SAP Quantity - Federated  ( * )  
+**sap_materialfound** - Federated  (**)  
 
 (*)  Disabled on form  
+(**) Hidden on form
+
 ```
             if (this.isCollection()) return (this);
             
