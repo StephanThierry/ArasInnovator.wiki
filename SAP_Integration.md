@@ -16,7 +16,7 @@ In `<ReferencedAssemblies>` add: `<name>$(binpath)/Newtonsoft.Json.dll</name>`
 Part Properties:  
 **sap_material** - String  
 **sap_materialbaseunit** - SAP Unit - Federated  ( * )  
-**sap_matlwrhsstkqtyinmatlbaseunit** SAP Quantity - Federated  ( * )  
+**sap_materialqty** SAP Quantity - Federated  ( * )  
 **sap_materialfound** - Federated  (**)  
 
 (*)  Disabled on form  
@@ -80,7 +80,7 @@ Part Properties:
                 this.setProperty("sap_materialfound", "1");
 
                 this.setProperty("sap_materialbaseunit", sap_materialbaseunit);
-                this.setProperty("sap_matlwrhsstkqtyinmatlbaseunit", qtyTotal.ToString("0.##"));
+                this.setProperty("sap_materialqty", qtyTotal.ToString("0.##"));
 
                 return (this);
             } catch
