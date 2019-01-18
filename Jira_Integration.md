@@ -23,9 +23,15 @@ Create the ItemType: Jira_ISSUE
 | --------    | -----       | -----------  | -------------- | 
 | jiraid      | ID          | String (50)  |                |
 | jiraurl     | URL         | String (150) |  Hidden: True  |
-| jirakey     | Key         | String (50)  |  KEYED NAME: 10|
+| jirakey     | Key         | String (50)  |  Keyes Name Order: 10|
 | title	      | Title	    | Federated    |                |
 | description | Description | Federated    |                |
 | issuetype   | IssueType   | Federated    |                |
 | status      | Status      | Federated    |                |
 
+**Server events:** 
+
+| Method| Event | 
+| --------    | -----       |
+| ARAS_JIRA_REST_onAfterGet | onAfterGet | 
+| ARAS_JIRA_REST_onBeforeAdd	| onBeforeAdd| 
