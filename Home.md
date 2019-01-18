@@ -2,6 +2,11 @@
 How to integrate an SAP Stock lookup into the "Part"-ItemType of Aras  
 [SAP Integration](SAP_Integration)
 
+### Jira Integration Proof-of-Concept
+How to do a 2-way integrate with Jira Issues    
+[Jira Integration](Jira_Integration)
+
+
 ### Tasks
 Tasks for Innovator configuring Solutions  
 [Usecase](ConfigUsecase)
