@@ -35,3 +35,92 @@ Create the ItemType: Jira_ISSUE
 | --------    | -----       |
 | ARAS_JIRA_REST_onAfterGet | onAfterGet | 
 | ARAS_JIRA_REST_onBeforeAdd	| onBeforeAdd| 
+
+**Settings:**  
+All settings are contained inside this method:  
+`ARAS_JIRA_Settings`  
+
+### ARAS_JIRA_REST_onBeforeAdd	
+
+
+### ARAS_JIRA_REST_onAfterGet:
+`Item JIRA_settings = this.getInnovator().applyMethod("ARAS_JIRA_Settings", "");`
+`string JIRA_user  = JIRA_settings.getProperty("JIRA_user",""); `
+`string JIRA_token = JIRA_settings.getProperty("JIRA_token",""); `
+`string JIRA_projectkey = JIRA_settings.getProperty("JIRA_projectkey","");`
+`string JIRA_baseURL = JIRA_settings.getProperty("JIRA_baseURL","");`
+`string html = string.Empty;`
+`string encoded = System.Convert.ToBase64String(System.Text.Encoding.GetEncoding("ISO-8859-1").GetBytes(JIRA_user+":"+JIRA_token));`
+
+`int attempts = 0;`
+`bool completedSuccessfully = false;`
+
+`while(attempts <= 1 && !completedSuccessfully){`
+    `string ids="(";`
+    `for (int i=0;i<this.getItemCount();i++){`
+        `string id = this.getItemByIndex(i).getProperty("jiraid","");`
+        `if (id!=""){`
+            `if (ids.Length>1){`
+                `ids=ids+",";`
+            `}`
+            `ids=ids+id;`
+        `}`
+    `}`
+    `ids=ids+")";`
+
+    `// execute the REST Call`
+    `string URL = JIRA_baseURL + "/search?jql=project=\"" + JIRA_projectkey + "\"+AND+id+in+"+ids;`
+    `HttpWebRequest request = (HttpWebRequest) WebRequest.Create(URL);`
+    `request.Headers.Add("Authorization","Basic "+encoded);`
+    
+    `JObject Result;`
+    `try`
+    `{`
+        `using(HttpWebResponse response = (HttpWebResponse)request.GetResponse()){`
+            `using(Stream stream = response.GetResponseStream()) {`
+                `using(StreamReader reader= new StreamReader(stream))`
+                `{`
+                    `html = reader.ReadToEnd();`
+                    `Result = JObject.Parse(html);`
+                `}`
+     
+                `IList<JToken> issueResults = Result["issues"].Children().ToList();`
+                
+                `// merge data`
+                `foreach (JToken issue in issueResults){`
+                    `for (int j =0;j<this.getItemCount();j++){`
+                        `if (this.getItemByIndex(j).getProperty("jiraid","")==issue["id"].ToString()){`
+                            `this.getItemByIndex(j).setProperty("status",issue["fields"]["status"]["name"].ToString());`
+                            `this.getItemByIndex(j).setProperty("title",issue["fields"]["summary"].ToString());`
+                            `this.getItemByIndex(j).setProperty("description",issue["fields"]["description"].ToString());`
+                            `this.getItemByIndex(j).setProperty("jirakey",issue["key"].ToString());`
+                            `this.getItemByIndex(j).setProperty("jiraurl",issue["self"].ToString());`
+                            `this.getItemByIndex(j).setProperty("issuetype",issue["fields"]["issuetype"]["name"].ToString());`
+                        `}`
+                    `}`
+                `}`
+            `}`
+        `}`
+        `completedSuccessfully = true;`
+    `}`
+    `catch`
+    `{`
+        `attempts++;`
+        `for (int i=0;i<this.getItemCount();i++){`
+                `URL = JIRA_baseURL + "/search?jql=project=\"" + JIRA_projectkey + "\"+AND+id="+this.getItemByIndex(i).getProperty("jiraid","");`
+                `request = (HttpWebRequest) WebRequest.Create(URL);`
+                `request.Headers.Add("Authorization","Basic "+encoded);`
+                
+                `try`
+                `{`
+                    `HttpWebResponse response = (HttpWebResponse)request.GetResponse();`
+                `} catch{`
+                    `Item deleteOrphanIssue = this.getInnovator().newItem("Jira_ISSUE", "delete");`
+                    `deleteOrphanIssue.setAttribute("where", "[Jira_ISSUE].jiraid='" + this.getItemByIndex(i).getProperty("jiraid","") + "'");`
+                    `deleteOrphanIssue.apply();`
+                    `if (this.isCollection()) this.removeItem(this.getItemByIndex(i));`
+                `}`
+        `}`
+    `}`
+`}`
+`return this;`
