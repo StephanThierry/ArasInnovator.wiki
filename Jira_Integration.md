@@ -159,3 +159,14 @@ while(attempts <= 1 && !completedSuccessfully){
 }
 return this;
 ```
+
+### ARAS_JIRA_Settings:
+```
+Innovator inn = this.getInnovator();
+Item JIRA_settings = inn.newItem("JIRA_settings","");
+JIRA_settings.setProperty("JIRA_projectkey", "-proj_key-");
+JIRA_settings.setProperty("JIRA_token", "-paste-token-here-");
+JIRA_settings.setProperty("JIRA_user", "your@email.com");
+JIRA_settings.setProperty("JIRA_baseURL", "https://[your-jira-instance]/rest/api/2");
+return JIRA_settings;
+```
