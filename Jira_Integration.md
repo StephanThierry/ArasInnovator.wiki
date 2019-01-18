@@ -41,7 +41,7 @@ All settings are contained inside this method:
 `ARAS_JIRA_Settings`  
 
 ### ARAS_JIRA_REST_onBeforeAdd	
-`
+```
 Item JIRA_settings = this.getInnovator().applyMethod("ARAS_JIRA_Settings", "");
 string JIRA_user  = JIRA_settings.getProperty("JIRA_user",""); 
 string JIRA_token = JIRA_settings.getProperty("JIRA_token",""); 
@@ -74,7 +74,7 @@ using(var streamReader = new StreamReader(httpResponse.GetResponseStream())){
 }
 
 return this;
-`
+```
 
 ### ARAS_JIRA_REST_onAfterGet:
 `
