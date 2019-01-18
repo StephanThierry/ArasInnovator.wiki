@@ -10,8 +10,8 @@ Install the latest version of Aras From aras.com.
 
 Add the 2 below references to `method-config.xml`. Look at this Aras community [Article](https://community.aras.com/b/english/posts/using-external-dlls-in-aras-innovator) for instructions on how to do that.
 
-`using Newtonsoft.Json;`
-`using Newtonsoft.Json.Linq;`
+`using Newtonsoft.Json;`  
+`using Newtonsoft.Json.Linq;`  
 
 ## Data model
 Create the ItemType: Jira_ISSUE  
@@ -38,7 +38,7 @@ Create the ItemType: Jira_ISSUE
 
 **Settings:**  
 All settings are contained inside this method:  
-`ARAS_JIRA_Settings`  
+`ARAS_JIRA_Settings` - If you don't want settings to be hardcoded inside the method-code - you can use the builtin "Variables" itemtype.  
 
 ### ARAS_JIRA_REST_onBeforeAdd	
 ```
