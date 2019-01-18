@@ -6,7 +6,7 @@ This implementation is based on an ArasLab project:
 https://community.aras.com/b/english/posts/calling-a-rest-web-service-from-an-aras-method
 
 ## Prereq:
-Install the latest version of Aras From aras.com.  
+Install the latest version of Innovator from: [Aras](http://aras.com/support).  
 
 Add the 2 below references to `method-config.xml`. Look at this Aras community [Article](https://community.aras.com/b/english/posts/using-external-dlls-in-aras-innovator) for instructions on how to do that.
 
