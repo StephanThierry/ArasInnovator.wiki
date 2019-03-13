@@ -40,3 +40,4 @@ Log back in as admin / or give your user access
 6. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
+7. Make sure members of Engineering can add classification to Test Results and update the values.
