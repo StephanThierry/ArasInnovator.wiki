@@ -1,3 +1,7 @@
+Link to video:
+https://www.youtube.com/watch?v=Iqn-rtKg1zA  
+
+
 SAP MATERIAL STOCK API Documentation:   
 https://api.sap.com/api/API_MATERIAL_STOCK_SRV/resource  
 
