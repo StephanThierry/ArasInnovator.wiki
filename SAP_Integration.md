@@ -7,10 +7,6 @@ SAP MATERIAL STOCK API Documentation:
 https://api.sap.com/api/API_MATERIAL_STOCK_SRV/resource  
 
 
-Before starting create a new API key:
-Sign up for a free account on: https://api.sap.com/ - that will allow you to create an API key  
-
-
 JSON Class generated using:  
 http://json2csharp.com/  
 
