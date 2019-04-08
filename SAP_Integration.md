@@ -1,9 +1,15 @@
 Link to video:
 https://www.youtube.com/watch?v=Iqn-rtKg1zA  
 
+Before starting, create a free account on the SAP HANA Cloud API using the link below. Then get a new API key by clicking the "Show API key"-button.  
 
 SAP MATERIAL STOCK API Documentation:   
 https://api.sap.com/api/API_MATERIAL_STOCK_SRV/resource  
+
+
+Before starting create a new API key:
+Sign up for a free account on: https://api.sap.com/ - that will allow you to create an API key  
+
 
 JSON Class generated using:  
 http://json2csharp.com/  
