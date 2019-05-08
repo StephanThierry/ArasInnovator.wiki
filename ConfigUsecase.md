@@ -30,15 +30,11 @@ ItemTypes:
 1. We must allow everyone to see the data but only 
    allow "Engineering" to add new items (p. 81 + p. 179)
 
-
-
 1. Create a user, add him to Engineering. Can you login as the user and make a new item? (p. 173)
 Log back in as admin / or give your user access
-2. If you have not already done so - implement the datamodel with all the requirements discussed in Task B
-
-4. Create lifecycle map Draft->Active->Closed
-5. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
-6. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
+1. Create lifecycle map Draft->Active->Closed
+1. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
+1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
 12. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
