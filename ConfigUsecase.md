@@ -37,4 +37,8 @@ Log back in as admin / or give your user access
 1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
-12. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
+1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
+1. Package the solution and Export the package. 
+1. Install another version of Innovator - or install a 2nd database on the current site. Remember to add that database to `InnovatorServerConfig.xml`   
+1. Import the package the other version / new database.  
+1. Test the solution  
