@@ -41,4 +41,5 @@ Log back in as admin / or give your user access
 1. Package the solution and Export the package. 
 1. Install another version of Innovator - or install a 2nd database on the current site. Remember to add that database to `InnovatorServerConfig.xml`   
 1. Import the package to the other version / new database.  
-1. Test the solution  
+1. Test the solution 
+1. Advanced! Write an AML query: "Given a Specific ECO (GUID) - find the Identity of the Assignment in the active Workflow step"  Hint. Start with the relationship "Workflow" - the ECO is the "source_id" and the Workflow Process is the related_id.    
