@@ -38,6 +38,12 @@ Log back in as admin / or give your user access
 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
 1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
+1. Create a "Reverse relationship lookup" on the Document ItemType that shows what Parts include this Document.
+   1. Create a null-relationship on the Document ItemType
+   1. Open the RelationshipType and goto the "Relationship View" (Relationship tab)
+   1. Set identity: World
+   1. Set Start Page: ../Solutions/PLM/scripts/ReverseItemsGrid.html
+   1. Set Parameter: 'ITName='+itemTypeName+'&itemID='+itemID+'&reverseITName=Part&reverseRelationshipName=Part Document'
 1. Package the solution and Export the package. 
 1. Install another version of Innovator - or install a 2nd database on the current site. Remember to add that database to `InnovatorServerConfig.xml`   
 1. Import the package to the other version / new database.  
