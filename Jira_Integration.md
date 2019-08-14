@@ -1,6 +1,6 @@
 # Aras Innovator - Jira Integration
 
-For an overview of the steps, check out our video: [link will come later]  
+For an overview of the steps, check out our video: https://www.youtube.com/watch?v=A23CtSf5LJA    
 
 This implementation is based on an ArasLab project:  
 https://community.aras.com/b/english/posts/calling-a-rest-web-service-from-an-aras-method
