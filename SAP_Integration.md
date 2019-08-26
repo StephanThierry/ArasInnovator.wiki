@@ -32,6 +32,8 @@ Part Properties:
 ### To test:
 Use item numbers found in the SAP Hana test system like: F-10B, FG126, FG129 or FG226
 
+In the example below we are using 2 different identifiers, item_number (internal) and sap_material - the SAP number. If you want to use only one just change the code `string material = this.getProperty("sap_material", "");` to `string material = this.getProperty("item_number", "");`  
+
 ```
             if (this.isCollection()) return (this);
             
