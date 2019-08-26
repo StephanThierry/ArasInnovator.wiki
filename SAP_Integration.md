@@ -28,6 +28,10 @@ Part Properties:
 (*)  Disabled on form  
 (**) Hidden on form
 
+
+### To test:
+Use item numbers found in the SAP Hana test system like: F-10B, FG126, FG129 or FG226
+
 ```
             if (this.isCollection()) return (this);
             
