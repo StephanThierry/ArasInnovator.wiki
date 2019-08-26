@@ -17,4 +17,6 @@ Tasks for Innovator configuring Solutions
 
 [Inserting logging statements into C# methods](InnovatorLog)  
 
-
+### Installing Aras Innovator 
+Scripts to automate the Innovator installation  
+[Aras Innovator - Install Scripts](ArasInnovatorInstallScripts)  
