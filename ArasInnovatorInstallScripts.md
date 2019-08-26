@@ -1,0 +1,24 @@
+## PowerShell script to download Innovator: (Start in admin mode and paste in the script below)
+```
+mkdir c:\Install  
+cd c:\Install  
+Invoke-WebRequest -Uri "https://www.aras.com/-/media/files/innovator/innovator-builds/innovatorsetup.ashx?la=en" -OutFile Innovator.zip
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[System.IO.Compression.ZipFile]::ExtractToDirectory("c:\Install\Innovator.zip", "c:\Install")
+``` 
+
+
+## CMD script to fulfill Server pre-req: (Start in admin mode and paste in the script below)  
+``` 
+@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+cinst netfx-4.5.2-devpack  -y
+cinst IIS-WebServer --source windowsfeatures -y
+cinst IIS-ASPNET45 --source windowsfeatures -y
+cinst IIS-NetFxExtensibility -Source WindowsFeatures  -y
+cinst IIS-NetFxExtensibility45 -Source WindowsFeatures  -y
+cinst dotnetcore-windowshosting --version 2.1.8  -y
+cinst notepadplusplus -y
+```   
+
+ 
+ 
