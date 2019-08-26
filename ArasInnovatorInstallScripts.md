@@ -22,6 +22,9 @@ cinst dotnetcore-windowshosting --version 2.1.8  -y
 cinst notepadplusplus -y
 ```   
 
+## SQL Server Express  
+https://www.microsoft.com/en-us/sql-server/sql-server-editions-express  
+  
 ## SQL Server Management Studio  
 https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017  
  
