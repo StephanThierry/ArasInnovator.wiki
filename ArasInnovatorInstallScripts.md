@@ -27,4 +27,9 @@ https://www.microsoft.com/en-us/sql-server/sql-server-editions-express
   
 ## SQL Server Management Studio  
 https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017  
- 
+
+The SQL Server Express + Management Studio installation is not always successful using 'choco' - but if you want to give it a try, here are the commands:
+```
+cinst sql-server-express -y
+cinst sql-server-management-studio -y
+```
