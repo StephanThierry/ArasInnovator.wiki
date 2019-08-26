@@ -2,7 +2,7 @@ NB! Pagenumbers are for 11 SP15 "Configuring_Solutions_Student_Manual.pdf"
 
 
 **Task A**  
-Parts:  
+Parts: (Demo database)    
 1. Search for all parts that start with "a" (p. 42)  
 2. Search for all parts that start with "a" OR "b" (p. 42)  
 3. Search for all parts that are NOT a "Component" (p. 46)  
@@ -10,7 +10,7 @@ Parts:
 
 If there are no parts in the database - use ItemType to run the searches:
 
-ItemTypes:    
+ItemTypes: (Empty installation)      
 1. Search for all ItemTypes that start with "a" (name) (p. 42)  
 2. Search for all ItemTypes that start with "a" OR "b" (p. 42)  
 3. How many ItemTypes do NOT start with "cmf_" (p. 46)  
