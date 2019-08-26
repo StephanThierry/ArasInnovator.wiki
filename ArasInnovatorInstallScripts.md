@@ -1,4 +1,5 @@
-## PowerShell script to download Innovator: (Start in admin mode and paste in the script below)
+## PowerShell script to download Innovator:  
+Start in admin mode and paste in the script below  
 ```
 mkdir c:\Install  
 cd c:\Install  
@@ -8,7 +9,8 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 ``` 
 
 
-## CMD script to fulfill Server pre-req: (Start in admin mode and paste in the script below)  
+## CMD script to fulfill Server pre-req:  
+Start in admin mode and paste in the script below  
 ``` 
 @powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 cinst netfx-4.5.2-devpack  -y
