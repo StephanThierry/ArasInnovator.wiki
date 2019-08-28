@@ -24,6 +24,8 @@ ItemTypes: (Empty installation)
     * Temperature (p. 95 + p. 102)  
     * Unit - Ensure the user can only pick "C", "K" or "F". (p. 96)
     * A Reference to a Part (only one part) (p. 97 + p. 102)
+    * Add a Sequence where the first number is: "TR-0001"  
+    * Make that Sequence the keyed name of the ItemType
 1. Create a simple form to view the data (p. 105-117)
 1. We must be able to add references to a number of documents (p. 187-202, 194)
 1. We must be able to add any number of comments (p. 198)
