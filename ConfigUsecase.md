@@ -28,7 +28,8 @@ ItemTypes: (Empty installation)
     * Make that Sequence the keyed name of the ItemType
 1. Create a simple form to view the data (p. 105-117)
 1. We must be able to add references to a number of documents (p. 187-202, 194)
-1. We must be able to add any number of comments (p. 198)
+1. We must be able to add any number of comments (not related to documents) (p. 198)
+    * For each comment, show who made the comment and when
 1. We must allow everyone to see the data but only 
    allow "Engineering" to add new items (p.77 + 80, p. 149-183)
 
