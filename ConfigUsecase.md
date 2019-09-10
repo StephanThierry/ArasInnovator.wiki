@@ -54,6 +54,6 @@ Log back in as admin / or give your user access
 
 
 **Development task:**
-1. Given a Specific ECO - find the Identity of the Assignment in the active Workflow step
-   * Write an AML query: "Given a Specific ECO (GUID) - find the Identity of the Assignment in the active Workflow step"  Hint. Start with the relationship "Workflow" - the ECO is the "source_id" and the Workflow Process is the related_id.    
+1. Write an AML query. Given a Specific ECO - find the Identity of the Assignment in the active Workflow step
+   * Hint! Start with the relationship "Workflow" - the ECO is the "source_id" (GUID) and the Workflow Process is the related_id.    
 1. Create an action on "ECO" that displays the keyed name of the above mentioned Identity
