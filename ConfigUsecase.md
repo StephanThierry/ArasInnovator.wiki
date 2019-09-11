@@ -58,6 +58,5 @@ Log back in as admin / or give your user access
    * Hint! Start with the relationship "Workflow" - the ECO is the "source_id" (GUID) and the Workflow Process is the related_id.    
 1. Create an action on "ECO" that displays the keyed name of the above mentioned Identity
 1. On TestResult - change the Keyed name to the sequence followed by the keyed name of the part wrapped in ( ) - for example "TR-0001 (MP0101)"
-   * Hints:
-         1. There is a ServerEvent called "GetKeyedName" that is fired every time the Keyed Name needs to be re-calculated. 
-         1. You need to update the keyed_name field of the item. What happens if you update the field using an AML query? How can avoid an infinite recursion? Look at the method ApplySQL(). 
+   * There is a ServerEvent called "GetKeyedName" that is fired every time the Keyed Name needs to be re-calculated. 
+   * You need to update the keyed_name field of the item. What happens if you update the field using an AML query? How can avoid an infinite recursion? Look at the method ApplySQL(). 
