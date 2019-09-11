@@ -63,5 +63,5 @@ Log back in as admin / or give your user access
    * Hint. Open the Item property and add an OnSearchDialog event that points to a JavaScript method with the appropriate filter.  
 1. On TestResult - change the Keyed name to the sequence (From B.2.) followed by the keyed name of the part wrapped in ( ) - for example **"TR-0001 (MP0101)"**
    * There is a ServerEvent called `GetKeyedName` that is fired every time the Keyed Name needs to be re-calculated. 
-   * The keyed name of an Item property is always returned as an attribute on the property: `this.getPropertyAttribute("_mypartitem","keyed_name","");`  
+   * The keyed name of an Item property is always returned as an attribute on that property: `this.getPropertyAttribute("_mypartitem","keyed_name","");`  
    * Remember to set the keyed_name property of the context item before returning. 
