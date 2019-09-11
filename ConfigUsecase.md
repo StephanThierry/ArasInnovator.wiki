@@ -40,6 +40,8 @@ Log back in as admin / or give your user access
 1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
+
+**Task C**  
 1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
 1. Create a "Reverse relationship lookup" on the Document ItemType that shows what Parts include this Document.
    1. Create a null-relationship on the Document ItemType
@@ -59,7 +61,7 @@ Log back in as admin / or give your user access
 1. Create an action on "ECO" that displays the keyed name of the above mentioned Identity
 1. Add a Filter on the Search Dialog for the Part item, that limits the search to only Parts that are in state "Released".
    * Hint. Open the Item property and add an OnSearchDialog event that points to a JavaScript method with the appropriate filter.  
-1. On TestResult - change the Keyed name to the sequence followed by the keyed name of the part wrapped in ( ) - for example **"TR-0001 (MP0101)"**
+1. On TestResult - change the Keyed name to the sequence (From B.2.) followed by the keyed name of the part wrapped in ( ) - for example **"TR-0001 (MP0101)"**
    * There is a ServerEvent called `GetKeyedName` that is fired every time the Keyed Name needs to be re-calculated. 
    * You need to update the keyed_name field of the item. What happens if you update the field using an AML query? How can avoid an infinite recursion? Look at the method `ApplySQL()`. 
    * The keyed name of an Item property is always returned as an attribute on the property: `this.getPropertyAttribute("_mypartitem","keyed_name","");`
