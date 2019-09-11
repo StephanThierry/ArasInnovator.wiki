@@ -65,3 +65,7 @@ Log back in as admin / or give your user access
    * There is a ServerEvent called `GetKeyedName` that is fired every time the Keyed Name needs to be re-calculated. 
    * The keyed name of an Item property is always returned as an attribute on that property: `this.getPropertyAttribute("_mypartitem","keyed_name","");`  
    * Remember to set the keyed_name property of the context item before returning. 
+1. In the main search grid order by "modified_on" (date) showing the most recently modified at the top. But NOT when another sort order is selected.
+   * What server event should we use to change the request?
+   * "OrderBy" is an attribute - remember to first read the content and return the request unchanged if it already contains something
+   * Set the OrderBy attribute and return the modified request.   
