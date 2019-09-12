@@ -67,5 +67,5 @@ Log back in as admin / or give your user access
    * Remember to set the keyed_name property of the context item before returning. 
 1. In the main search grid order by "modified_on" (date) showing the most recently modified at the top. But NOT when another sort order is selected.
    * What server event should we use to change the request?
-   * "OrderBy" is an attribute - remember to first read the content and return the request unchanged if it already contains something
+   * "OrderBy" is an attribute (sometimes referred to as "order_by") - remember to first read the content and return the request unchanged if it already contains something
    * Set the OrderBy attribute and return the modified request.   
