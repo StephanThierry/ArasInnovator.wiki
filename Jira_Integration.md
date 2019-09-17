@@ -172,7 +172,7 @@ JIRA_settings.setProperty("JIRA_baseURL", "https://[your-jira-instance]/rest/api
 return JIRA_settings;
 ```
 
-Note! If you are getting this error:   
-**The request was aborted: Could not create SSL/TLS secure channel**
+**Note!** If you are getting this error:     
+*The request was aborted: Could not create SSL/TLS secure channel*  
 Add this line to the beginning of your method:  
 `ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;`
