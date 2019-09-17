@@ -13,6 +13,11 @@ Add the 2 below references to `method-config.xml`. Look at this Aras community [
 `using Newtonsoft.Json;`  
 `using Newtonsoft.Json.Linq;`  
 
+## Getting a Jira-API token.    
+Log in to https://id.atlassian.com/manage/api-tokens.   
+Click Create API token.  
+From the dialog that appears, enter a memorable and concise Label for your token and click Create.  
+  
 ## Data model
 Create the ItemType: Jira_ISSUE  
 
