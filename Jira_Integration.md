@@ -49,6 +49,7 @@ string JIRA_projectkey = JIRA_settings.getProperty("JIRA_projectkey","");
 string JIRA_baseURL = JIRA_settings.getProperty("JIRA_baseURL","");
 string encoded = System.Convert.ToBase64String(System.Text.Encoding.GetEncoding("ISO-8859-1").GetBytes(JIRA_user+":"+JIRA_token));
 
+
 HttpWebRequest request = (HttpWebRequest)WebRequest.Create(JIRA_baseURL + "/issue/");
 request.ContentType="application/json";
 request.Method="POST";
@@ -170,3 +171,8 @@ JIRA_settings.setProperty("JIRA_user", "your@email.com");
 JIRA_settings.setProperty("JIRA_baseURL", "https://[your-jira-instance]/rest/api/2");
 return JIRA_settings;
 ```
+
+Note! If you are getting this error:   
+**The request was aborted: Could not create SSL/TLS secure channel**
+Add this line to the beginning of your method:  
+`ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;`
