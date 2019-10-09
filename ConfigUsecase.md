@@ -31,7 +31,7 @@ ItemTypes: (Empty installation)
 1. We must be able to add any number of comments (not related to documents) (p. 198)
     * For each comment, show who made the comment and when
 1. We must allow everyone to see the data but only 
-   allow "Engineering" to add new items (p.77 + 80, p. 149-183)
+   allow "Engineering" to add new items. If Engineering does not exist - how would you solve that problem? (p.77 + 80, p. 149-183)
 
 1. Create a user, add him to Engineering. Can you login as the user and make a new item? (p. 154)
 Log back in as admin / or give your user access
