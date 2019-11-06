@@ -36,10 +36,10 @@ ItemTypes: (Empty installation)
 1. Create a user, add him to Engineering. Can you login as the user and make a new item? (p. 154)
 Log back in as admin / or give your user access
 1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
-
-![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
 1. Create lifecycle map Draft->Active->Closed  (p. 239)
 1. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
+
+![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
 
 **Task C**  
 1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
