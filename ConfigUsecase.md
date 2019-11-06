@@ -29,7 +29,7 @@ ItemTypes: (Empty installation)
 1. Create a simple form to view the data (p. 105-117)
 1. We must be able to add references to a number of documents (p. 187-202, 194)
 1. We must be able to add any number of comments (not related to documents) (p. 198)
-    * For each comment, show who made the comment and when
+    * For each comment, show who made the comment and when (p. 93)
 1. We must allow everyone to see the data but only 
    allow "Engineering" to add new items. If Engineering does not exist - how would you solve that problem? (p.77 + 80, p. 149-183)
 
