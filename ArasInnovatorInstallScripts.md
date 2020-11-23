@@ -12,7 +12,8 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 ## CMD script to fulfill Server pre-req:  
 Start in admin mode and paste in the script below  
 ``` 
-@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+@powershell "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"
+SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 cinst netfx-4.5.2-devpack  -y
 cinst IIS-WebServer --source windowsfeatures -y
 cinst IIS-ASPNET45 --source windowsfeatures -y
