@@ -22,6 +22,14 @@ cinst dotnetcore-windowshosting --version 2.1.8  -y
 cinst notepadplusplus -y
 ```   
 
+If you are getting an OAuth 500 error, run these commands:  
+```
+choco install dotnetfx -y 
+choco install aspnetcore-runtimepackagestore --version 2.1.8 -y 
+choco install dotnetcore-runtime.install --version 2.1.8 -y 
+choco install dotnetcore-windowshosting --version 2.2.5 -y 
+```
+
 ## SQL Server Express  
 https://www.microsoft.com/en-us/sql-server/sql-server-editions-express  
   
