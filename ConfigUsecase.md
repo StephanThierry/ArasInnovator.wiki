@@ -3,39 +3,39 @@ NB! Pagenumbers are for 11 SP15 "Configuring_Solutions_Student_Manual.pdf"
 
 **Task A**  
 Parts: (Demo database)    
-1. Search for all parts that start with "a" (p. 42)  
-2. Search for all parts that start with "a" OR "b" (p. 42)  
-3. Search for all parts that are NOT a "Component" (p. 46)  
+1. Search for all parts that start with "a"  
+2. Search for all parts that start with "a" OR "b"  
+3. Search for all parts that are NOT a "Component"  
 4. Save your search (p. 48)  
 
 If there are no parts in the database - use ItemType to run the searches:
 
 ItemTypes: (Empty installation)      
-1. Search for all ItemTypes that start with "a" (name) (p. 42)  
-2. Search for all ItemTypes that start with "a" OR "b" (p. 42)  
-3. How many ItemTypes do NOT start with "cmf_" (p. 46)  
-4. Create a search and save it (p. 48)  
+1. Search for all ItemTypes that start with "a" (name) )  
+2. Search for all ItemTypes that start with "a" OR "b"   
+3. How many ItemTypes do NOT start with "cmf_"  
+4. Create a search and save it 
 
 
 **Task B**
-1. We need a template for storing "TestResult" (p. 66 + 79-82)  
+1. We need a template for storing "TestResult" 
 1. The datamodel must include the following:
-    * Description (p. 95 + p. 102) 
-    * Temperature (p. 95 + p. 102)  
-    * Unit - Ensure the user can only pick "C", "K" or "F". (p. 96)
-    * A Reference to a Part (only one part) (p. 97 + p. 102)
+    * Description 
+    * Temperature   
+    * Unit - Ensure the user can only pick "C", "K" or "F". 
+    * A Reference to a Part (only one part) 
     * Add a Sequence where the first number is: "TR-0001"  
     * Make that Sequence the keyed name of the ItemType
-1. Create a simple form to view the data (p. 105-117)
-1. We must be able to add references to a number of documents (p. 187-202, 194)
-1. We must be able to add any number of comments (not related to documents) (p. 198)
-    * For each comment, show who made the comment and when (p. 93)
+1. Create a simple form to view the data 
+1. We must be able to add references to a number of documents
+1. We must be able to add any number of comments (not related to documents) 
+    * For each comment, show who made the comment and when 
 1. We must allow everyone to see the data but only 
-   allow "Engineering" to add new items. If Engineering does not exist - how would you solve that problem? (p.77 + 80, p. 149-183)
+   allow "Engineering" to add new items. If Engineering does not exist - how would you solve that problem? 
 
-1. Create a user, add him to Engineering. Can you login as the user and make a new item? (p. 154)
+1. Create a user, add him to Engineering. Can you login as the user and make a new item? 
 Log back in as admin / or give your user access
-1. Create lifecycle map Draft->Active->Closed  (p. 239)
+1. Create lifecycle map Draft->Active->Closed 
 1. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
 1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
