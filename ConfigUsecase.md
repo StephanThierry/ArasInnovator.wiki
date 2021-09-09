@@ -39,9 +39,9 @@ Log back in as admin / or give your user access
 1. Associate the lifecycle with the TestResult itemtype and move an item along the lifecycle
 1. Create xProperties and xClasses as specified in the image below. And associate it with your TestResult ItemType and add it to the form. 
 ![xClass and xProperties](http://internal.minerva-it.com/MinervaWiki/images/xclassprops.png)
+1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
 
 **Task C**  
-1. Make sure members of Engineering can add classification to Test Results and update the values, without being "Classification Administrator".
 1. Create a "Reverse relationship lookup" on the Document ItemType that shows what Parts include this Document.
    1. Create a null-relationship on the Document ItemType
    1. Open the RelationshipType and goto the "Relationship View" (Relationship tab)
