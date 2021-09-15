@@ -58,8 +58,6 @@ Log back in as admin / or give your user access
 1. Write an AML query. Given a Specific ECO - find the Identity of the Assignment in the active Workflow step
    * Hint! Start with the relationship "Workflow" - the ECO is the "source_id" (GUID) and the Workflow Process is the related_id.    
 1. Create an action on "ECO" that displays the keyed name of the above mentioned Identity
-1. Add a Filter on the Search Dialog for the Part item, that limits the search to only Parts that are in state "Released".
-   * Hint. Open the Item property and add an OnSearchDialog event that points to a JavaScript method with the appropriate filter.  
 1. On TestResult - change the Keyed name to the sequence (From B.2.) followed by the keyed name of the part wrapped in ( ) - for example **"TR-0001 (MP0101)"**
    * There is a ServerEvent called `GetKeyedName` that is fired every time the Keyed Name needs to be re-calculated. 
    * The keyed name of an Item property is always returned as an attribute on that property: `this.getPropertyAttribute("_mypartitem","keyed_name","");`  
@@ -68,3 +66,5 @@ Log back in as admin / or give your user access
    * What server event should we use to change the request?
    * "OrderBy" is an attribute (sometimes referred to as "order_by") - remember to first read the content and return the request unchanged if it already contains something
    * Set the OrderBy attribute and return the modified request.   
+1. Add a Filter on the Search Dialog for the Part item, that limits the search to only Parts that are in state "Released".
+   * Hint. Open the Item property and add an OnSearchDialog event that points to a JavaScript method with the appropriate filter.  
